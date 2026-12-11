@@ -1,0 +1,9 @@
+[theme]
+base = "dark"
+primaryColor = "#60A5FA"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#162132"
+textColor = "#E5EDF7"
+[server]
+address = "localhost"
+port = 8501
